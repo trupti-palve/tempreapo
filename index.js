@@ -1,12 +1,10 @@
 const age = 20;
-const name = "Piyush ";
+const name1 = "Piyush ";
 const dob = "03-10-2000"; 
 
 function sayName() {
-    console.log("My Name is " + name);
+    console.log("My Name is " + name1);
     
 }
 
-function above18() {
-    return age > 18;
-} 
+
